@@ -8,13 +8,12 @@ files {
 	"stream/**/*",
 	"audio/*.dat151.rel",
 	"interiorproxies.meta",
-	"gabz_timecycle_mods_1.xml"
+	"timecycle_mods_1.xml"
 }
 
-client_script "preload.lua"
+client_script "main.lua"
 
 data_file "DLC_ITYP_REQUEST" "stream/**/*.ytyp"
 data_file "INTERIOR_PROXY_ORDER_FILE" "interiorproxies.meta"
 data_file "AUDIO_GAMEDATA" "audio/5d_bahamamamas_col_game.dat"
-
-data_file 'TIMECYCLEMOD_FILE' 'gabz_timecycle_mods_1.xml'
+data_file "TIMECYCLEMOD_FILE" "timecycle_mods_1.xml"

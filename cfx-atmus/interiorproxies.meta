@@ -5,21 +5,11 @@
 		<Item>apa_ss1_08_strm_0</Item>
 		<Item>hei_ss1_occl_02</Item>
 		<Item>int_bin_milo_</Item>
-		<Item>limbo</Item>
-		<Item>hopital2</Item>
-		<Item>creativeFranklin</Item>
-		<Item>creativeLostudios</Item>
-		<Item>creativeOneFloors</Item>
-		<Item>creativeSquare</Item>
-		<Item>creativeThreeFloors</Item>
-		<Item>creativeTwoFloors</Item>
-		<Item>creativeWarehouseL</Item>
-		<Item>creativeWarehouseM</Item>
-		<Item>creativeWarehouseS</Item>
 		<Item>bh1_occl_05</Item>
 		<Item>np_town_hall_milo_</Item>
 		<Item>town_hall_details</Item>
 		<Item>weazel_milo</Item>
 		<Item>int_italy2_milo_</Item>
+    <Item>gabz_mrpd_milo_</Item>
 	</proxies>
 </SInteriorOrderData>
