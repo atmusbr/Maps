@@ -7,8 +7,7 @@ this_is_a_map "yes"
 files {
 	"stream/**/*",
 	"audio/*.dat151.rel",
-	"interiorproxies.meta",
-	"timecycle_mods_1.xml"
+	"interiorproxies.meta"
 }
 
 client_script "main.lua"
@@ -16,4 +15,3 @@ client_script "main.lua"
 data_file "DLC_ITYP_REQUEST" "stream/**/*.ytyp"
 data_file "INTERIOR_PROXY_ORDER_FILE" "interiorproxies.meta"
 data_file "AUDIO_GAMEDATA" "audio/5d_bahamamamas_col_game.dat"
-data_file "TIMECYCLEMOD_FILE" "timecycle_mods_1.xml"
