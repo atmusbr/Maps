@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Dat151>
+  <Version value="35636732"/>
+  <Items>
+    <Item type="Interior" ntOffset="0">
+      <Name>hash_B19C938A</Name>
+      <Unk0 value="0xAAAAA044"/>
+      <Unk1 value="0xD4855127"/>
+      <Unk2 value="0x00000000"/>
+      <Rooms>
+        <Item>hash_B19C938A_limbo</Item>
+        <Item>hash_B19C938A_gallery</Item>
+        <Item>hash_B19C938A_office</Item>
+        <Item>hash_B19C938A_garage</Item>
+        <Item>hash_B19C938A_entrance</Item>
+        <Item>hash_B19C938A_bar</Item>
+        <Item>hash_B19C938A_kitchen</Item>
+        <Item>hash_B19C938A_chodba</Item>
+        <Item>hash_B19C938A_bath_1</Item>
+        <Item>hash_B19C938A_guest_1</Item>
+        <Item>hash_B19C938A_bath_2</Item>
+        <Item>hash_B19C938A_guest_2</Item>
+      </Rooms>
+    </Item>
+    <Item type="InteriorRoom" ntOffset="0">
+      <Name>hash_B19C938A_limbo</Name>
+      <Flags0 value="0xAAAAAAAA"/>
+      <MloRoom>limbo</MloRoom>
+      <Zone/>
+      <Unk02 value="0"/>
+      <Unk03 value="0.35"/>
+      <Reverb value="0"/>
+      <Echo value="0"/>
+      <Sound>null_sound</Sound>
+      <Unk07 value="0"/>
+      <Unk08 value="0"/>
+      <Unk09 value="0"/>
+      <Unk10 value="0.7"/>
+      <Unk11 value="0"/>
+      <Unk12 value="50"/>
+      <Unk13/>
+      <SoundSet>hash_D4855127</SoundSet>
+    </Item>
+    <Item type="InteriorRoom" ntOffset="0">
+      <Name>hash_B19C938A_gallery</Name>
+      <Flags0 value="0xAAAAAAAA"/>
+      <MloRoom>gallery</MloRoom>
+      <Zone/>
+      <Unk02 value="0"/>
+      <Unk03 value="0.35"/>
+      <Reverb value="0.2"/>
+      <Echo value="0.2"/>
+      <Sound>null_sound</Sound>
+      <Unk07 value="0"/>
+      <Unk08 value="0"/>
+      <Unk09 value="0"/>
+      <Unk10 value="0.7"/>
+      <Unk11 value="0"/>
+      <Unk12 value="50"/>
+      <Unk13/>
+      <SoundSet>hash_D4855127</SoundSet>
+    </Item>
+    <Item type="InteriorRoom" ntOffset="0">
+      <Name>hash_B19C938A_office</Name>
+      <Flags0 value="0xAAAAAAAA"/>
+      <MloRoom>office</MloRoom>
+      <Zone/>
+      <Unk02 value="0"/>
+      <Unk03 value="0.35"/>
+      <Reverb value="0"/>
+      <Echo value="0"/>
+      <Sound>null_sound</Sound>
+      <Unk07 value="0"/>
+      <Unk08 value="0"/>
+      <Unk09 value="0"/>
+      <Unk10 value="0.7"/>
+      <Unk11 value="0"/>
+      <Unk12 value="50"/>
+      <Unk13/>
+      <SoundSet>hash_D4855127</SoundSet>
+    </Item>
+    <Item type="InteriorRoom" ntOffset="0">
+      <Name>hash_B19C938A_garage</Name>
+      <Flags0 value="0xAAAAAAAA"/>
+      <MloRoom>garage</MloRoom>
+      <Zone/>
+      <Unk02 value="0"/>
+      <Unk03 value="0.35"/>
+      <Reverb value="0.5"/>
+      <Echo value="0.7"/>
+      <Sound>null_sound</Sound>
+      <Unk07 value="0"/>
+      <Unk08 value="0"/>
+      <Unk09 value="0"/>
+      <Unk10 value="0.7"/>
+      <Unk11 value="0"/>
+      <Unk12 value="50"/>
+      <Unk13/>
+      <SoundSet>hash_D4855127</SoundSet>
+    </Item>
+    <Item type="InteriorRoom" ntOffset="0">
+      <Name>hash_B19C938A_entrance</Name>
+      <Flags0 value="0xAAAAAAAA"/>
+      <MloRoom>entrance</MloRoom>
+      <Zone/>
+      <Unk02 value="0"/>
+      <Unk03 value="0.35"/>
+      <Reverb value="0.5"/>
+      <Echo value="0.7"/>
+      <Sound>null_sound</Sound>
+      <Unk07 value="0"/>
+      <Unk08 value="0"/>
+      <Unk09 value="0"/>
+      <Unk10 value="0.7"/>
+      <Unk11 value="0"/>
+      <Unk12 value="50"/>
+      <Unk13/>
+      <SoundSet>hash_D4855127</SoundSet>
+    </Item>
+    <Item type="InteriorRoom" ntOffset="0">
+      <Name>hash_B19C938A_bar</Name>
+      <Flags0 value="0xAAAAAAAA"/>
+      <MloRoom>bar</MloRoom>
+      <Zone/>
+      <Unk02 value="0"/>
+      <Unk03 value="0.35"/>
+      <Reverb value="0"/>
+      <Echo value="0"/>
+      <Sound>null_sound</Sound>
+      <Unk07 value="0"/>
+      <Unk08 value="0"/>
+      <Unk09 value="0"/>
+      <Unk10 value="0.7"/>
+      <Unk11 value="0"/>
+      <Unk12 value="50"/>
+      <Unk13/>
+      <SoundSet>hash_D4855127</SoundSet>
+    </Item>
+    <Item type="InteriorRoom" ntOffset="0">
+      <Name>hash_B19C938A_kitchen</Name>
+      <Flags0 value="0xAAAAAAAA"/>
+      <MloRoom>kitchen</MloRoom>
+      <Zone/>
+      <Unk02 value="0"/>
+      <Unk03 value="0.35"/>
+      <Reverb value="0.1"/>
+      <Echo value="0.1"/>
+      <Sound>null_sound</Sound>
+      <Unk07 value="0"/>
+      <Unk08 value="0"/>
+      <Unk09 value="0"/>
+      <Unk10 value="0.7"/>
+      <Unk11 value="0"/>
+      <Unk12 value="50"/>
+      <Unk13/>
+      <SoundSet>hash_D4855127</SoundSet>
+    </Item>
+    <Item type="InteriorRoom" ntOffset="0">
+      <Name>hash_B19C938A_chodba</Name>
+      <Flags0 value="0xAAAAAAAA"/>
+      <MloRoom>chodba</MloRoom>
+      <Zone/>
+      <Unk02 value="0"/>
+      <Unk03 value="0.35"/>
+      <Reverb value="0.2"/>
+      <Echo value="0.2"/>
+      <Sound>null_sound</Sound>
+      <Unk07 value="0"/>
+      <Unk08 value="0"/>
+      <Unk09 value="0"/>
+      <Unk10 value="0.7"/>
+      <Unk11 value="0"/>
+      <Unk12 value="50"/>
+      <Unk13/>
+      <SoundSet>hash_D4855127</SoundSet>
+    </Item>
+    <Item type="InteriorRoom" ntOffset="0">
+      <Name>hash_B19C938A_bath_1</Name>
+      <Flags0 value="0xAAAAAAAA"/>
+      <MloRoom>bath_1</MloRoom>
+      <Zone/>
+      <Unk02 value="0"/>
+      <Unk03 value="0.35"/>
+      <Reverb value="0"/>
+      <Echo value="0"/>
+      <Sound>null_sound</Sound>
+      <Unk07 value="0"/>
+      <Unk08 value="0"/>
+      <Unk09 value="0"/>
+      <Unk10 value="0.7"/>
+      <Unk11 value="0"/>
+      <Unk12 value="50"/>
+      <Unk13/>
+      <SoundSet>hash_D4855127</SoundSet>
+    </Item>
+    <Item type="InteriorRoom" ntOffset="0">
+      <Name>hash_B19C938A_guest_1</Name>
+      <Flags0 value="0xAAAAAAAA"/>
+      <MloRoom>guest_1</MloRoom>
+      <Zone/>
+      <Unk02 value="0"/>
+      <Unk03 value="0.35"/>
+      <Reverb value="0"/>
+      <Echo value="0"/>
+      <Sound>null_sound</Sound>
+      <Unk07 value="0"/>
+      <Unk08 value="0"/>
+      <Unk09 value="0"/>
+      <Unk10 value="0.7"/>
+      <Unk11 value="0"/>
+      <Unk12 value="50"/>
+      <Unk13/>
+      <SoundSet>hash_D4855127</SoundSet>
+    </Item>
+    <Item type="InteriorRoom" ntOffset="0">
+      <Name>hash_B19C938A_bath_2</Name>
+      <Flags0 value="0xAAAAAAAA"/>
+      <MloRoom>bath_2</MloRoom>
+      <Zone/>
+      <Unk02 value="0"/>
+      <Unk03 value="0.35"/>
+      <Reverb value="0"/>
+      <Echo value="0"/>
+      <Sound>null_sound</Sound>
+      <Unk07 value="0"/>
+      <Unk08 value="0"/>
+      <Unk09 value="0"/>
+      <Unk10 value="0.7"/>
+      <Unk11 value="0"/>
+      <Unk12 value="50"/>
+      <Unk13/>
+      <SoundSet>hash_D4855127</SoundSet>
+    </Item>
+    <Item type="InteriorRoom" ntOffset="0">
+      <Name>hash_B19C938A_guest_2</Name>
+      <Flags0 value="0xAAAAAAAA"/>
+      <MloRoom>guest_2</MloRoom>
+      <Zone/>
+      <Unk02 value="0"/>
+      <Unk03 value="0.35"/>
+      <Reverb value="0"/>
+      <Echo value="0"/>
+      <Sound>null_sound</Sound>
+      <Unk07 value="0"/>
+      <Unk08 value="0"/>
+      <Unk09 value="0"/>
+      <Unk10 value="0.7"/>
+      <Unk11 value="0"/>
+      <Unk12 value="50"/>
+      <Unk13/>
+      <SoundSet>hash_D4855127</SoundSet>
+    </Item>
+  </Items>
+</Dat151>
